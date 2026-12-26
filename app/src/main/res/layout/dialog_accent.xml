@@ -1,0 +1,129 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="6dp">
+
+        <LinearLayout
+            android:id="@+id/presets"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/dark_preview"
+                style="@style/Waqto.Text.Body"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:minHeight="44dp"
+                android:gravity="center"
+                android:padding="6dp"
+                android:text="@string/accent_dark_preview" />
+            <TextView
+                android:id="@+id/light_preview"
+                style="@style/Waqto.Text.Body"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:minHeight="44dp"
+                android:gravity="center"
+                android:padding="6dp"
+                android:text="@string/accent_light_preview" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/Waqto.Text.Muted"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="9dp"
+            android:text="@string/accent_preview_help" />
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:shrinkColumns="0"
+            android:stretchColumns="1">
+            <TableRow android:gravity="center_vertical">
+                <TextView
+                    style="@style/Waqto.Text.Body"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:labelFor="@+id/hex_color"
+                    android:text="@string/accent_hex" />
+                <EditText
+                    android:id="@+id/hex_color"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:fontFamily="monospace"
+                    android:hint="@string/accent_hex_example"
+                    android:imeOptions="actionDone"
+                    android:importantForAutofill="no"
+                    android:inputType="textVisiblePassword"
+                    android:maxLength="7"
+                    android:minHeight="48dp"
+                    android:singleLine="true"
+                    android:textColor="@color/ink"
+                    android:textColorHint="@color/muted" />
+            </TableRow>
+            <TableRow android:gravity="center_vertical">
+                <TextView
+                    style="@style/Waqto.Text.Body"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:labelFor="@+id/hue"
+                    android:text="@string/accent_hue" />
+                <SeekBar
+                    android:id="@+id/hue"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="12dp"
+                    android:max="359" />
+            </TableRow>
+            <TableRow android:gravity="center_vertical">
+                <TextView
+                    style="@style/Waqto.Text.Body"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:labelFor="@+id/saturation"
+                    android:text="@string/accent_saturation" />
+                <SeekBar
+                    android:id="@+id/saturation"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="12dp"
+                    android:max="100" />
+            </TableRow>
+            <TableRow android:gravity="center_vertical">
+                <TextView
+                    style="@style/Waqto.Text.Body"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:labelFor="@+id/brightness"
+                    android:text="@string/accent_brightness" />
+                <SeekBar
+                    android:id="@+id/brightness"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="12dp"
+                    android:max="100" />
+            </TableRow>
+        </TableLayout>
+    </LinearLayout>
+</ScrollView>

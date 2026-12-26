@@ -1,0 +1,27 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:paddingStart="20dp" android:paddingEnd="20dp" android:orientation="vertical">
+    <EditText android:id="@+id/search" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@drawable/bg_surface" android:minHeight="48dp" android:paddingStart="14dp"
+        android:paddingEnd="14dp" android:hint="@string/search_apps" android:inputType="text"
+        android:gravity="center_vertical|start" android:textColor="@color/ink" android:textColorHint="@color/muted"
+        android:imeOptions="actionDone" android:maxLines="1" android:autofillHints="" />
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:scrollbars="none">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:id="@+id/range" style="@style/Waqto.Action" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="@string/date_range" />
+            <Button android:id="@+id/sort" style="@style/Waqto.Action" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="@string/sort" />
+            <Button android:id="@+id/category" style="@style/Waqto.Action" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="@string/category" />
+        </LinearLayout>
+    </HorizontalScrollView>
+    <TextView android:id="@+id/empty" style="@style/Waqto.Text.Muted" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:paddingTop="16dp" android:text="@string/empty" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/list" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false" android:paddingBottom="12dp" />
+    <Button android:id="@+id/more" style="@style/Waqto.Action" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:visibility="gone" />
+</LinearLayout>
